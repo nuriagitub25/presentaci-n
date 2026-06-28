@@ -1,0 +1,24 @@
+echo "# presentaci-n" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/nuriagitub25/presentaci-n.git
+ git push -u origin main
+# Sistema de Gestión de Estudiantes (PHP)
+
+## Descripción
+Aplicación simple en PHP que demuestra el uso de programación orientada a objetos.
+
+## Funcionalidades
+- Crear estudiantes
+- Mostrar datos
+- Verificar si aprueban
+
+## Tecnologías
+- PHP
+- HTML
+
+## Autor
+Nuria Sarahi Jimenez Zarco
+``
